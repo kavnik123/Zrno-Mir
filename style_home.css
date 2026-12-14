@@ -1,0 +1,620 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+a
+{
+    text-decoration: none;
+    color: #FFE6A7;
+}
+
+#crna
+{
+    color: #000000;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.heroWrapper{
+    background-color: rgb(0, 255, 234);
+    width: 100%;
+    height: 100vh;
+}
+
+.head{
+    background-color: #432818;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.logotip_area
+{
+    height: 100%;
+    width: 20%;
+    background-image: url(slike/logotip.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.tab_area
+{
+    height: 100%;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+
+.domov
+{
+     height: 80%;
+    width: 20%;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.trgovina
+{
+     height: 80%;
+    width: 20%;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kosarica_area
+{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.kosarica
+{
+    height: 80%;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.prikaz{
+    background-color: blue;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+}
+
+.levi{
+    background-color: #421b6f;
+    width: 50%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+}
+
+.kava{
+    background-color: #6f1d1b;
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.najboljsa_kava{
+    background-color: #6f1d1b;
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.napis{
+    background-color: #6f1d1b;
+    width: 70%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slika_najboljša_kava{
+    background-color: #ffe6a7;
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.slika{
+    background-color: 6f1d1b;
+    width: 75%;
+    height: 20vh;
+    background-image: url(slike/coffee_and_beans.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 20px;
+}
+
+.slika img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin-top: 20px;
+}
+
+.napis_najboljša_kava{
+    background-color: #ffe6a7;
+    width: 80%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.zrno{
+    background-color: #6f1d1b;
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.desni{         
+    background-image: url(slike/cozy_cafe.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 50%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.napis_desni{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.opis{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.oglej_si_kavo{
+    width: 50%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button{
+    width: 90%;
+    height: 5vh;
+    font-size: 15px;
+    text-align: center;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p{
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #ffe6a7;
+}
+
+ #kava_prazena_z_mirom{
+    font-size: 30px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: #ffe6a7;
+    text-align: center;
+ }
+
+ #najboljša_kava{
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #000000;
+ }
+
+.ponudba{
+    background-color: green;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.text_area{
+    background-color: black;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.priljubljena_kava{
+    background-color: #ffffff;
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.vsa_kava{
+    background-color: #ffffff;
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.picture_area{
+    background-color: #ffffff;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+}
+
+.prva{
+    background-color:#99582A;
+}
+
+.Etiopija{
+    height: 60%;
+    width: 90%;
+    background-color: #FFE6A7;
+    background-image: url(slike/etiopian_seeds.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+
+.druga{
+    background-color:#99582A;
+}
+
+.Peru{
+    height: 60%;
+    width: 90%;
+    background-color: #FFE6A7;  
+    background-image: url(slike/peru_seeds.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+
+.tretja{
+   background-color:#99582A;
+}
+
+.Kolumbija{
+    height: 60%;
+    width: 90%;
+    background-color: #FFE6A7; 
+    background-image: url(slike/columbian_seeds.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+
+.cetrta{
+   background-color:#99582A
+}
+
+.Kenija{
+    height: 60%;
+    width: 90%;
+    background-color: #FFE6A7; 
+    background-image: url(slike/kenya_seeds.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+
+.prva,.druga,.tretja,.cetrta{
+    background-color: #FFE6A7;
+    width: 23%;
+    height: 90%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.stevilo_ime{
+    background-color: #FFE6A7; 
+    height: 20%;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cena{
+    height: 20%;
+    width: 90%;
+    background-color: #FFE6A7;
+    margin-bottom: 10px;
+}
+
+.stevilo{
+    height: 70%;
+    width: 20%;
+    background-color: #FFE6A7;
+    margin-right: 30px;
+}
+
+.ime{
+    height: 70%;
+    width: 50%;
+    background-color: #FFE6A7;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#vsa_kava
+{
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #000000;
+    margin-right: 20px;
+}
+
+#priljubljena_kava
+{
+    font-size: 30px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: #000000;
+    text-align: center;
+    margin-left: 20px;
+}
+
+#cena{
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #000000;
+}
+
+#stevilo{
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #000000;
+    text-align: center;
+}
+
+#ime{
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #000000;
+    text-align: center;
+}
+
+.praženje{
+    background-image: url(slike/roasting_beans.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    background-color: yellow;
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+}
+
+.text{
+    background-color: #BB9457;
+    width: 400px;
+    height: 300px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+#umetnost_praženja{
+   font-size: 15px;
+    font-family: sans-serif;
+    color: #000000;
+    text-align: center;
+    font-weight: bold;
+    margin:10px
+}
+
+h3{
+    font-size: 30px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: #000000;
+    text-align: center;
+    font-weight: bold;
+}
+
+.kavarna{
+    background-color: #6f1d1b;
+    width: 100%;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.besedilo
+{
+    height: 100%;
+    width: 50%;
+}
+
+.zemljevid
+{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.mapa
+{
+    height: 70%;
+    width: 80%;
+      background-image: url(slike/zemljevid.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+
+#kavarna
+{
+    font-size: 30px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: #ffe6a7;
+    margin-left: 20px;
+}
+
+h5
+{
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #ffe6a7;
+    margin-left: 20px;
+}
+
+h4
+{
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #000000;
+    
+}
+
+.obisci_kavarno 
+{
+    height: 30px;
+    width: 150px;
+    background-color: #FFE6A7;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+#naslov
+{
+margin-left: 20px;
+    color: #ffe6a7;
+
+}
+
+.footer{
+    background-color: #432818;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction: row;
+}
+
+.info
+{
+    width: 33.33%;
+    height: 100%;
+}
+
+.kavarna_noga
+{
+    width: 100%;
+    height: 50%;
+    
+}
+
+.povezave
+{
+    width: 33.33%;
+    height: 100%;
+}
+
+.povezave_noga
+{
+    width: 100%;
+    height: 50%;
+    
+}
+
+.kontakt
+{
+    width: 33.33%;
+    height: 100%;
+}
+
+.kontakt_noga
+{
+    width: 100%;
+    height: 50%;
+    
+}
+
+.besedilo_noga
+{
+    width: 100%;
+    height: 50%;
+}
+
+#glavno
+{
+    font-size: 20px;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    color: #ffe6a7;
+    margin-left: 20px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#pod_glavno{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
