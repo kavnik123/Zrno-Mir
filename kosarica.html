@@ -20,19 +20,128 @@
 
     <main class="kosarica_vsebina">
 
-            <div class="narocilo">
-                <a href="trgovina.html.html">&lt; Nazaj v trgovino</a>
-                <h2>Kontakt</h2>
-                <h2>Dostava</h2>
-                <h2>Plačilo</h2>
+    <div class="narocilo">
+
+        <a href="trgovina.html">&lt; Nazaj v trgovino</a>
+
+        <h3>Hitro plačilo (neobvezno)</h3>
+
+        <div class="vrstica">
+            <button type="button">PayPal</button>
+            <button type="button">Google Pay</button>
+        </div>
+
+        <p class="ali">ALI</p>
+        <hr>
+
+        <form>
+
+            <h2>Kontakt</h2>
+            <input type="email" placeholder="E-pošta">
+
+            <h2>Dostava</h2>
+            <input type="text" placeholder="Ime in priimek">
+            <input type="text" placeholder="Naslov">
+
+            <div class="vrstica">
+                <input type="text" placeholder="Poštna št.">
+                <input type="text" placeholder="Kraj">
             </div>
 
-            <div class="Pregled">
-                <h2>Pregled naročila</h2>
+            <select>
+                <option>Pošta Slovenije - 3,50 €</option>
+            </select>
+
+            <h2>Plačilo</h2>
+
+            <div class="vrstica">
+                <button type="button">Kartica</button>
+                <button type="button">PayPal</button>
             </div>
 
-    </main>
+            <input type="text" placeholder="Številka kartice" disabled>
 
+            <div class="vrstica">
+                <input type="text" placeholder="Veljavnost (MM/LL)" disabled>
+                <input type="text" placeholder="Varnostna koda" disabled>
+            </div>
+
+            <label>
+                <input type="checkbox">
+                Naslov za račun = naslov dostave
+            </label>
+
+            <p>Predstavitveno naročilo brez plačila.</p>
+
+            <button type="button" class="oddaj">
+                Oddaj naročilo
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="pregled">
+
+        <div class="izdelek">
+            <img src="slike/etiopian_seeds.jpg" alt="Etiopija">
+
+            <div class="podatki_izdelka">
+                <h3>Etiopija</h3>
+                <p>250 g, zrna</p>
+                <button type="button">- 1 +</button>
+            </div>
+
+            <div class="cena_izdelka">
+                <p>12,90 €</p>
+                <button type="button">Odstrani</button>
+            </div>
+        </div>
+
+        <div class="izdelek">
+            <img src="slike/brazilian_beans.jpg" alt="Brazilija">
+
+            <div class="podatki_izdelka">
+                <h3>Brazilija</h3>
+                <p>250 g, zrna</p>
+                <button type="button">- 1 +</button>
+            </div>
+
+            <div class="cena_izdelka">
+                <p>10,90 €</p>
+                <button type="button">Odstrani</button>
+            </div>
+        </div>
+
+        <div class="popust">
+            <input type="text" placeholder="Koda za popust">
+            <button type="button">Uporabi</button>
+        </div>
+
+        <p>Predvidena dostava: 3-5 dni</p>
+
+        <div class="znesek">
+            <p>Vmesna vsota - 2 izdelka</p>
+            <p>23,80 €</p>
+        </div>
+
+        <div class="znesek">
+            <p>Dostava</p>
+            <p>3,50 €</p>
+        </div>
+
+        <hr>
+
+        <div class="znesek">
+            <h2>Skupaj</h2>
+            <h2>27,30 €</h2>
+        </div>
+
+        <p>Vključuje DDV</p>
+
+    </div>
+
+</main>
     <footer class="noga_kosarice">
 
         <div>
