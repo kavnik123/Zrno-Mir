@@ -471,3 +471,142 @@ h3
     justify-content: center;
     align-items: center;
 }
+
+
+
+
+
+/* kosarica */
+
+.glava_kosarice {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #432818;
+    color: #FFE6A7;
+    padding: 15px 30px;
+}
+
+.glava_kosarice img {
+    width: 100px;
+} 
+
+.glava_kosarice a {
+    color: #FFE6A7;
+    text-decoration: none;
+}
+
+.kosarica_vsebina {
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    background-color: #FFE6A7;
+    color: #432818;
+    font-family: sans-serif;
+}
+
+.kosarica_vsebina a {
+    color: #432818;
+}
+
+.narocilo {
+    width: 50%;
+}
+
+.pregled {
+    width: 50%;
+    padding: 25px;
+    background-color: #BB9457;
+    border: 1px solid #432818;
+    box-sizing: border-box;
+}
+
+.kosarica_vsebina input,
+.kosarica_vsebina select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #99582A;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.kosarica_vsebina button {
+    background-color: #99582A;
+    color: #FFE6A7;
+    border: 1px solid #432818;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.kosarica_vsebina .vrstica {
+    display: flex;
+    gap: 15px;
+}
+
+.kosarica_vsebina .vrstica button,
+.kosarica_vsebina .vrstica input {
+    width: 50%;
+}
+
+.kosarica_vsebina .ali {
+    text-align: center;
+}
+
+.kosarica_vsebina input[type="checkbox"] {
+    width: auto;
+}
+
+.kosarica_vsebina .oddaj {
+    width: 100%;
+    margin-top: 30px;
+    background-color: #6F1D1B;
+    font-size: 20px;
+}
+
+.kosarica_vsebina .izdelek {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.kosarica_vsebina .izdelek img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+}
+
+.cena_izdelka {
+    margin-left: auto;
+    text-align: right;
+}
+
+.kosarica_vsebina .popust {
+    display: flex;
+    gap: 10px;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+.kosarica_vsebina .popust input {
+    margin-bottom: 0;
+}
+
+.kosarica_vsebina .znesek {
+    display: flex;
+    justify-content: space-between;
+}
+
+.noga_kosarice {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: #432818;
+    color: #FFE6A7;
+}
+
+.noga_kosarice a {
+    color: #FFE6A7;
+}
