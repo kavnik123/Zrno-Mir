@@ -1,0 +1,21 @@
+# LaTeX pomocne datoteke
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Sistemske datoteke
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Nastavitve urejevalnikov
+.vscode/
+.idea/
+
+# Začasne datoteke
+*.tmp
+*.bak
