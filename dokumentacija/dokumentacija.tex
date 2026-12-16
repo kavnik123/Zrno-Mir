@@ -1,0 +1,163 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[slovene]{babel}
+\usepackage{graphicx}
+\usepackage{url}
+
+\title{Dokumentacija spletne strani Zrno \& Mir}
+\author{Leon Kavnik, Naj Rejavc in Ožbi Fric}
+\date{16. december 2026}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Opis spletne strani}
+Zrno \& Mir je spletna stran za predstavitev kavarne in pražarne ter
+ponudbe kavnih zrn. Sestavljajo jo tri strani:
+
+\begin{itemize}
+\item \textbf{Domov} -- predstavitev podjetja, priljubljene kave, praženje
+in podatki o kavarni.
+\item \textbf{Trgovina} -- pregled osmih vrst kavnih zrn s cenami.
+\item \textbf{Košarica} -- pregled izbranih izdelkov in obrazec za naročilo.
+\end{itemize}
+
+Trenutna različica je predstavitvena. Videz je izdelan, nakupovanje pa še
+ne deluje.
+
+\section{Tehnični del}
+
+\subsection{Struktura projekta}
+\begin{verbatim}
+Zrno-Mir/
+  .github/workflows/deploy.yml
+  slike/
+  .gitignore
+  README.md
+  FUNKCIONALNOSTI.md
+  index.html
+  trgovina.html
+  kosarica.html
+  style_home.css
+  style_trgovina.css
+  pregled.tex
+  pregled.pdf
+  wireframe_pregled.png
+  Wireframe - 1 - domov.png
+  Wireframe - 2 - trgovina.png
+  Wireframe - 3 - košarica.png
+\end{verbatim}
+
+\begin{itemize}
+\item \texttt{deploy.yml} -- samodejna objava strani na GitHub Pages.
+\item \texttt{slike/} -- slike, ki jih uporabljata spletna stran in dokument
+\texttt{pregled.tex}.
+\item \texttt{.gitignore} -- seznam datotek, ki jih Git ne shranjuje.
+\item \texttt{README.md} -- povezava do objavljene strani.
+\item \texttt{FUNKCIONALNOSTI.md} -- seznam načrtovanih funkcionalnosti.
+\item \texttt{index.html} -- domača stran.
+\item \texttt{trgovina.html} -- trgovina.
+\item \texttt{kosarica.html} -- košarica.
+\item \texttt{style\_home.css} -- oblikovanje domače strani.
+\item \texttt{style\_trgovina.css} -- oblikovanje trgovine in košarice.
+\item \texttt{pregled.tex} in \texttt{pregled.pdf} -- pregled obstoječih
+rešitev.
+\item Datoteke \texttt{Wireframe} in \texttt{wireframe\_pregled.png} --
+skice strani.
+\end{itemize}
+
+\subsection{Strani in povezave med njimi}
+\begin{itemize}
+\item \textbf{index.html:} meni vodi na vse tri strani. Povezavi
+``Oglej si kavo'' in ``Vsa kava'' vodita v trgovino.
+\item \textbf{trgovina.html:} meni vodi na domačo stran, trgovino in
+košarico.
+\item \textbf{kosarica.html:} logotip vodi domov, povezava
+``Nazaj v trgovino'' v trgovino. V nogi sta povezavi Domov in Trgovina.
+\end{itemize}
+
+\subsection{Uporabljene tehnologije in orodja}
+\begin{itemize}
+\item \textbf{HTML} za vsebino in \textbf{CSS} za oblikovanje.
+\item \textbf{Google Fonts} za pisavo Oswald.
+\item \textbf{Git in GitHub} za shranjevanje kode in sodelovanje.
+\item \textbf{GitHub Actions in GitHub Pages} za objavo strani.
+\item \textbf{LaTeX} za dokumentacijo.
+\end{itemize}
+
+Stran ne uporablja JavaScripta, strežnika ali podatkovne baze.
+
+\subsection{Prenos in odpiranje na računalniku}
+\begin{enumerate}
+\item Odprite \url{https://github.com/kavnik123/Zrno-Mir}.
+\item Kliknite zeleni gumb \textbf{Code} in nato \textbf{Download ZIP}.
+\item Preneseno datoteko ZIP razširite (v Windows: desni klik,
+``Extract All'').
+\item V razširjeni mapi dvakrat kliknite \texttt{index.html}.
+\item Stran se odpre v spletnem brskalniku.
+\end{enumerate}
+
+Če imate nameščen Git, lahko projekt prenesete tudi z ukazom:
+
+\begin{verbatim}
+git clone https://github.com/kavnik123/Zrno-Mir.git
+\end{verbatim}
+
+Namestitev dodatnih programov za prikaz strani ni potrebna. Internet je
+potreben le za pisavo Oswald, sicer se uporabi nadomestna pisava.
+
+Objavljena stran je na naslovu
+\url{https://kavnik123.github.io/Zrno-Mir/}.
+
+\newpage
+\section{Navodila za uporabo}
+
+\subsection{Domača stran}
+Obiskovalec se po strani premika z drsenjem in z menijem na vrhu. Domača
+stran je prikazana na sliki~\ref{domov}. Na njej si lahko ogleda
+predstavitev podjetja, štiri priljubljene kave in njihove cene, opis
+praženja ter naslov in odpiralni čas kavarne. S klikom na ``Oglej si kavo''
+ali ``Vsa kava'' odpre trgovino.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\textwidth,height=0.7\textheight,keepaspectratio]{slike_dokumentacije/domov.png}
+\caption{Domača stran.}
+\label{domov}
+\end{figure}
+
+\newpage
+\subsection{Trgovina}
+V trgovini (slika~\ref{trgovina}) si obiskovalec ogleda osem vrst kave in
+njihove cene. Polje za iskanje in gumbi ``V košarico'' so trenutno samo
+prikazani in še ne delujejo. Košarico odpre s klikom na ``Košarica'' v
+meniju.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\textwidth]{slike_dokumentacije/trgovina.png}
+\caption{Trgovina s kavnimi zrni.}
+\label{trgovina}
+\end{figure}
+
+\newpage
+\subsection{Košarica}
+Na sliki~\ref{kosarica} sta prikazana primer izbranih izdelkov in znesek
+naročila. Obiskovalec lahko vpiše kontaktne podatke in podatke za dostavo
+ter označi potrditveno polje. Polja za podatke o kartici so onemogočena.
+
+Spreminjanje količine, odstranjevanje izdelkov, koda za popust in oddaja
+naročila še ne delujejo. Plačila ni.
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=\textwidth]{slike_dokumentacije/kosarica.png}
+\caption{Košarica z obrazcem za naročilo.}
+\label{kosarica}
+\end{figure}
+
+\end{document}
